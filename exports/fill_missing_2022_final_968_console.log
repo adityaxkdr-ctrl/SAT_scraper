@@ -1,0 +1,6 @@
+
+[*] Starting fill-missing scan for 1 tasks.
+[-] Skipping 2022; actual count 992 already meets expected count 992.
+
+[✓] Fill-missing scan has finished executing.
+[*] Wrote audit reports: exports/audit_report.csv, exports/audit_report.json, exports/audit_report.md

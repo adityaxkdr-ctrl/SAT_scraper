@@ -1,0 +1,5 @@
+year,actual_count,expected_count,difference,status,searched_this_run,found_this_run,saved_this_run,highest_found_case_no,last_checked_case_no,first_appeal_no,last_appeal_no,stop_reason,errors
+2022,992,992,0,OK,0,0,0,,,0001/2022,1046/2022,,0
+2023,726,726,0,OK,0,0,0,,,0001/2023,0726/2023,,0
+2024,530,530,0,OK,0,0,0,,,0001/2024,0723/2024,,0
+2025,433,433,0,OK,0,0,0,,,0001/2025,0571/2025,,0

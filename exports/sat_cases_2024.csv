@@ -1,0 +1,531 @@
+case_id,appeal_no,case_type,filing_date,disposal_date,case_status,listing_date_count,petitioners,respondents,scraped_on
+100010000152024,0001/2024,SEBI,27-12-2023,15-04-2024,Dispose,3,Gautam Labdhi Commodities Pvt. Ltd.,Securities and Exchange Board of India,23-06-2026
+100010000162024,0002/2024,SEBI,29-12-2023,15-04-2024,Dispose,2,Steel City Commodities Pvt. Ltd.,Securities and Exchange Board of India,23-06-2026
+100010000172024,0003/2024,SEBI,01-01-2024,15-04-2024,Dispose,2,Omkam Commodities Pvt. Ltd.,Securities and Exchange Board of India,23-06-2026
+100010000182024,0004/2024,SEBI,02-01-2024,15-04-2024,Dispose,2,Adinath Commtrade Pvt. Ltd.,Securities and Exchange Board of India,23-06-2026
+100010000192024,0005/2024,SEBI,03-01-2024,15-04-2024,Dispose,2,Nirmal Bang Commodities Pvt. Ltd.,Securities and Exchange Board of India,23-06-2026
+100010000052024,0006/2024,SEBI,16-10-2023,,Pending,29,Gaurav Kumar,SEBI,23-06-2026
+100010000102024,0007/2024,SEBI,16-10-2023,,Pending,13,Aakash Joshi,SEBI,23-06-2026
+100010000092024,0008/2024,SEBI,13-10-2023,,Pending,24,Highbrow Market Research Private Limited,SEBI,23-06-2026
+100010002562024,0009/2024,SEBI,21-09-2023,25-03-2026,Dispose,16,"Vishal Nigam,",NSEIL,23-06-2026
+100010000202024,0010/2024,SEBI,28-08-2023,30-04-2024,Dispose,6,Gajraj Singh Chauhan,Securities and Exchange Board of India,23-06-2026
+100010000112024,0011/2024,SEBI,12-10-2023,22-04-2025,Dispose,9,Sunglow Capital Services Ltd,NSEIL,23-06-2026
+100010000022024,0012/2024,SEBI,25-10-2023,,Pending,15,M K Aromatics Ltd,BSE Limited,23-06-2026
+100010000212024,0013/2024,SEBI,26-10-2023,,Pending,14,Sanjay Kumar Agrawal,SEBI,23-06-2026
+100010000222024,0014/2024,SEBI,07-12-2023,,Pending,4,Aryavrat Suppliers Private Limited,SEBI,23-06-2026
+100010000062024,0015/2024,SEBI,20-12-2023,22-08-2024,Dispose,5,T. Venkattram Reddy,Securities and Exchange Board of India,23-06-2026
+100010000032024,0016/2024,SEBI,01-11-2023,,Pending,17,Concord Drugs Limited,SEBI,23-06-2026
+100010000232024,0017/2024,SEBI,07-11-2023,,Pending,12,T. Narasimha Reddy,SEBI,23-06-2026
+100010000242024,0018/2024,SEBI,07-11-2023,,Pending,12,P. Chandrakala,SEBI,23-06-2026
+100010000252024,0019/2024,SEBI,07-11-2023,,Pending,11,P. Venkataram Reddy,SEBI,23-06-2026
+100010000042024,0020/2024,SEBI,01-11-2023,19-02-2026,Dispose,8,Binoy Gupta,SEBI,23-06-2026
+100010000262024,0021/2024,SEBI,01-11-2023,,Pending,17,Murugan M Thevar,SEBI,23-06-2026
+100010000272024,0022/2024,SEBI,01-11-2023,,Pending,6,Murugan M Thevar,SEBI,23-06-2026
+100010000282024,0023/2024,SEBI,01-11-2023,,Pending,6,Valliammal M Thevar,SEBI,23-06-2026
+100010000292024,0024/2024,SEBI,01-11-2023,,Pending,6,Valliammal M Thevar,SEBI,23-06-2026
+100010000302024,0025/2024,SEBI,02-11-2023,,Pending,8,Sudhirkumar Choudhary,SEBI,23-06-2026
+100010000312024,0026/2024,SEBI,03-11-2023,24-10-2024,Dispose,9,Vishal Ahuja,Securities and Exchange Board of India,23-06-2026
+100010000322024,0027/2024,SEBI,03-11-2023,15-05-2024,Dispose,5,Jyoti Munver,Securities and Exchange Board of India,23-06-2026
+100010000332024,0028/2024,SEBI,19-10-2023,30-04-2024,Dispose,5,Handful Investrade Pvt. Ltd.,Securities and Exchange Board of India,23-06-2026
+100010000342024,0029/2024,SEBI,02-11-2023,30-04-2024,Dispose,3,Banas Finance Ltd.,Securities and Exchange Board of India,23-06-2026
+100010000352024,0030/2024,SEBI,22-12-2023,,Pending,20,Harinder Kumar Sahu,SEBI,23-06-2026
+100010000132024,0031/2024,SEBI,08-11-2023,,Pending,16,N. R. Panicker,SEBI,23-06-2026
+100010000362024,0032/2024,SEBI,09-11-2023,07-05-2024,Dispose,5,Mrs. Urrshila Kerkar,Securities and Exchange Board of India,23-06-2026
+100010000372024,0033/2024,SEBI,09-11-2023,06-03-2025,Dispose,10,Kas Capital Fund Ltd.,SEBI,23-06-2026
+100010000382024,0034/2024,SEBI,10-11-2023,,Pending,20,Samco Securities Limited,SEBI,23-06-2026
+100010000012024,0035/2024,SEBI,11-11-2023,29-07-2024,Dispose,7,Himanshu Agarwal,Securities and Exchange Board of India,23-06-2026
+100010000392024,0036/2024,SEBI,13-11-2023,,Pending,5,Arun Ramchandra Gole,SEBI,23-06-2026
+100010000402024,0037/2024,SEBI,13-11-2023,,Pending,3,Shivakumar Gattai Kamballa,SEBI,23-06-2026
+100010000412024,0038/2024,SEBI,13-11-2023,,Pending,3,Subhash V. Dongre,SEBI,23-06-2026
+100010002572024,0039/2024,SEBI,18-11-2023,04-03-2024,Dispose,3,Palace Heights Avenues LLP,Securities and Exchange Board of India,23-06-2026
+100010000422024,0040/2024,SEBI,21-11-2023,,Pending,13,Bharat Mohanlal Mehta,SEBI,23-06-2026
+100010000432024,0041/2024,SEBI,24-11-2023,11-09-2025,Dispose,11,ACML Capital Markets Ltd.,NSE Clearing Limited,23-06-2026
+100010000142024,0042/2024,SEBI,27-11-2023,09-08-2024,Dispose,5,N. B. I. Industrial Finance Company Limited,National Stock Exchange Of India Limited,23-06-2026
+100010000082024,0043/2024,SEBI,28-11-2023,,Pending,16,Satco Capital Markets Limited,BSE Limited,23-06-2026
+100010000442024,0044/2024,SEBI,28-11-2023,,Pending,3,Shubhra Khandelwal,SEBI,23-06-2026
+100010000452024,0045/2024,SEBI,28-11-2023,,Pending,2,Ankit Khandelwal,SEBI,23-06-2026
+100010000462024,0046/2024,SEBI,28-11-2023,,Pending,2,Maya Devi Khandelwal,SEBI,23-06-2026
+100010000472024,0047/2024,SEBI,28-11-2023,,Pending,2,Dropdi Devi,SEBI,23-06-2026
+100010000482024,0048/2024,SEBI,28-11-2023,,Pending,2,Amit Khandelwal,SEBI,23-06-2026
+100010000492024,0049/2024,SEBI,28-11-2023,,Pending,2,Nidhi Khandelwal,SEBI,23-06-2026
+100010000502024,0050/2024,SEBI,09-10-2023,13-06-2024,Dispose,4,Deepshikha,Securities and Exchange Board of India,23-06-2026
+100010000522024,0051/2024,SEBI,06-10-2023,13-06-2024,Dispose,2,Anil Kumar Madhogaria,Securities and Exchange Board of India,23-06-2026
+100010000532024,0052/2024,SEBI,17-10-2023,13-06-2024,Dispose,2,Kumar Gourav Agrawal,Securities and Exchange Board of India,23-06-2026
+100010000542024,0053/2024,SEBI,20-10-2023,13-06-2024,Dispose,2,Kalpesh Uadni HUF,Securities and Exchange Board of India,23-06-2026
+100010000552024,0054/2024,SEBI,31-10-2023,13-06-2024,Dispose,2,Rakesh Golechcha,Securities and Exchange Board of India,23-06-2026
+100010000562024,0055/2024,SEBI,15-11-2023,13-06-2024,Dispose,2,Premier Commosale Pvt Ltd,Securities and Exchange Board of India,23-06-2026
+100010000572024,0056/2024,SEBI,15-11-2023,13-06-2024,Dispose,2,Jyoti Kriwala,Securities and Exchange Board of India,23-06-2026
+100010000582024,0057/2024,SEBI,15-11-2023,13-06-2024,Dispose,2,Sanchita Roy,Securities and Exchange Board of India,23-06-2026
+100010000592024,0058/2024,SEBI,16-11-2023,13-06-2024,Dispose,2,Manoj Jain HUF,Securities and Exchange Board of India,23-06-2026
+100010000602024,0059/2024,SEBI,17-11-2023,13-06-2024,Dispose,2,Yash Pal HUF,Securities and Exchange Board of India,23-06-2026
+100010000612024,0060/2024,SEBI,18-11-2023,13-06-2024,Dispose,2,Anuj Bajoria HUF,Securities and Exchange Board of India,23-06-2026
+100010000622024,0061/2024,SEBI,22-11-2023,13-06-2024,Dispose,3,Rishi Bajoria,Securities and Exchange Board of India,23-06-2026
+100010000632024,0062/2024,SEBI,22-11-2023,13-06-2024,Dispose,2,Ritu Bajoria,Securities and Exchange Board of India,23-06-2026
+100010000642024,0063/2024,SEBI,23-11-2023,13-06-2024,Dispose,2,Sumit Agarwal,Securities and Exchange Board of India,23-06-2026
+100010000652024,0064/2024,SEBI,23-11-2023,13-06-2024,Dispose,2,Harish Chndra Baldewa,Securities and Exchange Board of India,23-06-2026
+100010000662024,0065/2024,SEBI,03-01-2024,15-04-2024,Dispose,3,Systematix Commodities Services Private Limited,Securities and Exchange Board of India,23-06-2026
+100010000672024,0066/2024,SEBI,04-01-2024,17-01-2024,Dispose,1,Rashi Equisearch Pvt. Ltd.,BSE Limited,23-06-2026
+100010000682024,0067/2024,SEBI,11-01-2024,15-04-2024,Dispose,3,Indira Commodities Private limited,Securities and Exchange Board of India,23-06-2026
+100010000692024,0068/2024,SEBI,28-11-2023,14-06-2024,Dispose,3,Mohammad Sohaib,Securities and Exchange Board of India,23-06-2026
+100010000702024,0069/2024,SEBI,20-11-2023,09-08-2024,Dispose,8,Venkatraman Ranganathan,Securities and Exchange Board of India,23-06-2026
+100010000712024,0070/2024,SEBI,02-12-2023,,Pending,15,Dinesh Jajodia,SEBI,23-06-2026
+100010000722024,0071/2024,SEBI,07-12-2023,26-06-2025,Dispose,12,Fingravy Wealth Creation Servics Private Limited,SEBI,23-06-2026
+100010000732024,0072/2024,SEBI,15-12-2023,26-06-2025,Dispose,3,Ashutosh Sharma,SEBI,23-06-2026
+100010000742024,0073/2024,SEBI,08-12-2023,,Pending,13,Tradebulls Securities Pvt Ltd,NSEIL,23-06-2026
+100010000752024,0074/2024,SEBI,08-12-2023,,Pending,5,Tradebulls Securities Pvt Ltd,Multi commodity Exchange of India limited,23-06-2026
+100010000762024,0075/2024,SEBI,09-12-2023,01-05-2024,Dispose,5,Arun Mantex Limited,Securities and Exchange Board of India,23-06-2026
+100010000512024,0076/2024,SEBI,09-12-2023,01-10-2024,Dispose,9,Jaypee Infratech Limited,Securities and Exchange Board of India,23-06-2026
+100010000122024,0077/2024,SEBI,12-12-2023,18-09-2025,Dispose,27,Mr. Viresh Joshi,SEBI,23-06-2026
+100010000772024,0078/2024,SEBI,13-12-2023,,Pending,1,Impressive Trading Pvt. Ltd.,SEBI,23-06-2026
+100010000782024,0079/2024,SEBI,14-12-2023,,Pending,1,Sovin Tading Pvt. Ltd,SEBI,23-06-2026
+100010000792024,0080/2024,SEBI,14-12-2023,,Pending,1,Sunrath Trading Pvt. Ltd.,SEBI,23-06-2026
+100010000802024,0081/2024,SEBI,15-12-2023,,Pending,16,Mr. Chiranjilal Jayram Vyas,SEBI,23-06-2026
+100010000812024,0082/2024,SEBI,16-12-2023,,Pending,3,Saurabh Ashok Shinde,SEBI,23-06-2026
+100010000822024,0083/2024,SEBI,16-12-2023,,Pending,3,Kuber Udyog Limited,SEBI,23-06-2026
+100010000832024,0084/2024,SEBI,14-12-2023,13-06-2024,Dispose,2,Deepak Manojbhai Chudasama,Securities and Exchange Board of India,23-06-2026
+100010000842024,0085/2024,SEBI,30-11-2023,13-06-2024,Dispose,1,Rishi Bajoria HUF,Securities and Exchange Board of India,23-06-2026
+100010002772024,0086/2024,SEBI,30-11-2023,13-06-2024,Dispose,1,Adarsh Agarwalla,Securities and Exchange Board of India,23-06-2026
+100010000852024,0087/2024,SEBI,30-11-2023,13-06-2024,Dispose,1,S Asha Ram Vimal boob HUF,Securities and Exchange Board of India,23-06-2026
+100010000862024,0088/2024,SEBI,08-12-2023,13-06-2024,Dispose,1,Cornflower Tradecom Private Limited,Securities and Exchange Board of India,23-06-2026
+100010000872024,0089/2024,SEBI,23-01-2024,27-02-2024,Dispose,3,Aman Kokrady,Securities and Exchange Board of India,23-06-2026
+100010000072024,0090/2024,SEBI,08-01-2024,20-02-2026,Dispose,20,Som Distilleries And Breweries Ltd,SEBI,23-06-2026
+100010000882024,0091/2024,SEBI,16-01-2024,15-04-2024,Dispose,3,Ray Trading Private Limited,Securities and Exchange Board of India,23-06-2026
+100010000892024,0092/2024,SEBI,25-01-2024,,Pending,15,Rashi Equisearch Pvt. Ltd.,BSE Limited,23-06-2026
+100010000902024,0093/2024,SEBI,31-01-2024,02-12-2025,Dispose,16,Ravi Chilikuri,SEBI,23-06-2026
+100010000912024,0094/2024,SEBI,24-01-2024,,Pending,15,Master Capital Services Ltd,NSEIL,23-06-2026
+100010000922024,0095/2024,SEBI,29-10-2023,16-05-2024,Dispose,5,Mr. Bhavesh P. Bhensdadia,Securities and Exchange Board of India,23-06-2026
+100010000932024,0096/2024,SEBI,31-10-2023,17-06-2026,Dispose,22,M/S. MI Research,SEBI,23-06-2026
+100010000942024,0097/2024,SEBI,27-11-2023,28-06-2024,Dispose,4,Eros International Media Ltd,Securities and Exchange Board of India,23-06-2026
+100010000952024,0098/2024,SEBI,27-11-2023,28-06-2024,Dispose,3,Pradeep Kumar Dwivedi,Securities and Exchange Board of India,23-06-2026
+100010000962024,0099/2024,SEBI,27-11-2023,28-06-2024,Dispose,3,Sunil Arjan Lulla,Securities and Exchange Board of India,23-06-2026
+100010000972024,0100/2024,SEBI,28-11-2023,28-06-2024,Dispose,3,Eros Worldwide FZE,Securities and Exchange Board of India,23-06-2026
+100010000982024,0101/2024,SEBI,28-11-2023,28-06-2024,Dispose,3,Eros Digital Private Limited,Securities and Exchange Board of India,23-06-2026
+100010000992024,0102/2024,SEBI,16-12-2023,11-12-2024,Dispose,4,Sanjay Kumar Agrawal,Securities and Exchange Board of India,23-06-2026
+100010001002024,0103/2024,SEBI,18-12-2023,09-09-2024,Dispose,6,JSEL Securities LTD,Securities and Exchange Board of India,23-06-2026
+100010001012024,0104/2024,SEBI,19-12-2023,,Pending,5,M/s SMIFS Ltd,NSEIL,23-06-2026
+100010001022024,0105/2024,SEBI,19-11-2023,,Pending,18,KBS India Ltd,NSEIL,23-06-2026
+100010001032024,0106/2024,SEBI,19-12-2023,15-04-2024,Dispose,2,MMTC Limited,Securities and Exchange Board of India,23-06-2026
+100010001042024,0107/2024,SEBI,21-12-2023,,Pending,18,Kapil Wadhawan,SEBI,23-06-2026
+100010001052024,0108/2024,SEBI,21-12-2023,,Pending,14,Chetan Shah,SEBI,23-06-2026
+100010001062024,0109/2024,SEBI,29-12-2023,,Pending,5,Mr. Rajesh Bhagat,SEBI,23-06-2026
+100010001072024,0110/2024,SEBI,27-12-2023,,Pending,12,Vijay Ghanshambhai Pujara,SEBI,23-06-2026
+100010001082024,0111/2024,SEBI,27-12-2023,,Pending,19,Manjulaben Bahveshkumar Rangee,SEBI,23-06-2026
+100010001092024,0112/2024,SEBI,27-12-2023,,Pending,9,Nilesh Kishanbhai Pandya,SEBI,23-06-2026
+100010001102024,0113/2024,SEBI,28-12-2023,11-12-2024,Dispose,9,Prashant Prabhakar Gadkari,Securities and Exchange Board of India,23-06-2026
+100010001112024,0114/2024,SEBI,29-12-2023,04-09-2025,Dispose,21,Arvind Kumar Mishra,SEBI,23-06-2026
+100010001122024,0115/2024,SEBI,18-12-2023,13-06-2024,Dispose,2,Hareshkumar Ramniklal Vora,Securities and Exchange Board of India,23-06-2026
+100010001132024,0116/2024,SEBI,19-01-2024,13-06-2024,Dispose,1,G.R. Industries And Finance Ltd,Securities and Exchange Board of India,23-06-2026
+100010001142024,0117/2024,SEBI,08-02-2024,19-04-2024,Dispose,2,M/s Bajaj Hindusthan Sugar Ltd.,Securities and Exchange Board of India,23-06-2026
+100010001152024,0118/2024,SEBI,25-01-2024,15-01-2025,Dispose,17,M/s Veronica Production Limited,BSE Limited,23-06-2026
+100010001162024,0119/2024,SEBI,02-02-2024,20-06-2024,Dispose,3,Kotak Commodity Services Pvt. Ltd.,Securities and Exchange Board of India,23-06-2026
+100010001172024,0120/2024,SEBI,03-01-2024,,Pending,6,Shrikant Bhalakia,SEBI,23-06-2026
+100010001182024,0121/2024,SEBI,19-12-2023,11-06-2026,Dispose,17,Prince Securities,SEBI,23-06-2026
+100010001192024,0122/2024,SEBI,22-11-2023,,Pending,17,Bull Research Investment Advisors Pvt. Ltd,SEBI,23-06-2026
+100010001202024,0123/2024,SEBI,22-11-2023,,Pending,9,Bull Research Investment Advisors Pvt. Ltd,SEBI,23-06-2026
+100010001222024,0124/2024,SEBI,04-12-2023,,Pending,17,Mrs. Anu Wadhawan,SEBI,23-06-2026
+100010001232024,0125/2024,SEBI,04-12-2023,,Pending,3,Mrs.Malti Wadhawan,SEBI,23-06-2026
+100010001242024,0126/2024,SEBI,12-12-2023,09-07-2024,Dispose,3,Siddharth Shrivastava,Securities and Exchange Board of India,23-06-2026
+100010001252024,0127/2024,SEBI,14-12-2023,18-11-2025,Dispose,13,Mr. Anoop Singh Tomar,Securities and Exchange Board of India,23-06-2026
+100010001262024,0128/2024,SEBI,15-12-2023,24-09-2024,Dispose,8,Diamond Power Infrastructure Limited,National Stock Exchange Of India Limited,23-06-2026
+100010001272024,0129/2024,SEBI,21-12-2023,29-11-2024,Dispose,3,Mr. Mangiram Sharma,Securities and Exchange Board of India,23-06-2026
+100010001282024,0130/2024,SEBI,21-12-2023,29-11-2024,Dispose,3,Mr. Manoj Sharma,Securities and Exchange Board of India,23-06-2026
+100010001292024,0131/2024,SEBI,05-01-2024,15-04-2024,Dispose,2,Hem Multi Commodities Private Limited,Securities and Exchange Board of India,23-06-2026
+100010001302024,0132/2024,SEBI,05-01-2024,11-07-2025,Dispose,17,Subhash Chandra,SEBI,23-06-2026
+100010001312024,0133/2024,SEBI,02-01-2024,,Pending,1,Asha Mohan Kala,SEBI,23-06-2026
+100010001322024,0134/2024,SEBI,01-01-2024,16-12-2024,Dispose,12,Fortunescript Services Private Limited,SEBI,23-06-2026
+100010001332024,0135/2024,SEBI,04-01-2024,13-03-2025,Dispose,9,Spectrum Technoprojects Private Limited,SEBI,23-06-2026
+100010001342024,0136/2024,SEBI,10-01-2024,,Pending,14,Panafic Industrials Limited,SEBI,23-06-2026
+100010001352024,0137/2024,SEBI,31-01-2024,,Pending,14,NNM Securities Private Limited,NSEIL,23-06-2026
+100010001362024,0138/2024,SEBI,08-02-2024,23-09-2025,Dispose,11,Kokila Dipak Desai,SEBI,23-06-2026
+100010001372024,0139/2024,SEBI,28-12-2023,,Pending,8,Shri Govind Raj Rao,SEBI,23-06-2026
+100010001382024,0140/2024,SEBI,11-01-2024,,Pending,1,Anjali Krishnadev Bahuguna,SEBI,23-06-2026
+100010002782024,0141/2024,SEBI,09-01-2024,,Pending,2,Moglesh Chanappa Koni,SEBI,23-06-2026
+100010001392024,0142/2024,SEBI,09-01-2024,,Pending,3,Laxman Dhananjay Gunde,SEBI,23-06-2026
+100010001402024,0143/2024,SEBI,10-01-2024,15-05-2024,Dispose,4,K Ramakrishna,Securities and Exchange Board of India,23-06-2026
+100010001412024,0144/2024,SEBI,11-01-2024,,Pending,16,Mr. Yogesh Kukadia,SEBI,23-06-2026
+100010001422024,0145/2024,SEBI,01-12-2023,13-06-2024,Dispose,2,Atit Commercial Company Private Limited,Securities and Exchange Board of India,23-06-2026
+100010001432024,0146/2024,SEBI,05-12-2023,13-06-2024,Dispose,2,Jayant Shah HUF,Securities and Exchange Board of India,23-06-2026
+100010001442024,0147/2024,SEBI,12-12-2023,13-06-2024,Dispose,2,Rukmani Devi Goenka,Securities and Exchange Board of India,23-06-2026
+100010001452024,0148/2024,SEBI,16-12-2023,13-06-2024,Dispose,2,Anuj Bajoia,Securities and Exchange Board of India,23-06-2026
+100010001462024,0149/2024,SEBI,16-02-2024,,Pending,16,Mr. Girish Talwalkar,SEBI,23-06-2026
+100010001472024,0150/2024,SEBI,16-02-2024,,Pending,9,Mr. Girish Talwalkar,SEBI,23-06-2026
+100010001492024,0151/2024,SEBI,16-02-2024,,Pending,15,Mr. Rushabh Satra,BSE Limited,23-06-2026
+100010001502024,0152/2024,SEBI,04-03-2024,,Pending,12,M/S. Benison Stock Broking Private Limited,NSEIL,23-06-2026
+100010001512024,0153/2024,SEBI,22-11-2023,13-06-2024,Dispose,1,Kankriya Construction Private Limited,Securities and Exchange Board of India,23-06-2026
+100010001522024,0154/2024,SEBI,05-12-2023,05-09-2024,Dispose,2,Jadav Manojkumar Motibhai HUF,Securities and Exchange Board of India,23-06-2026
+100010001532024,0155/2024,SEBI,06-12-2023,13-06-2024,Dispose,1,Jadav Bharatkumar Ramabhai HUF,Securities and Exchange Board of India,23-06-2026
+100010001542024,0156/2024,SEBI,06-12-2023,13-06-2024,Dispose,1,Mukund International Private Limited,Securities and Exchange Board of India,23-06-2026
+100010001552024,0157/2024,SEBI,26-12-2023,13-06-2024,Dispose,1,Priyambada Chandak,Securities and Exchange Board of India,23-06-2026
+100010001562024,0158/2024,SEBI,28-12-2023,13-06-2024,Dispose,1,Sanjay Kumar Daga HUF,Securities and Exchange Board of India,23-06-2026
+100010001572024,0159/2024,SEBI,28-12-2023,13-06-2024,Dispose,1,Jadav Bhupendrakumar Ramabhai HUF,Securities and Exchange Board of India,23-06-2026
+100010001582024,0160/2024,SEBI,01-01-2024,,Pending,5,Mrs.Indira Karkera,SEBI,23-06-2026
+100010001592024,0161/2024,SEBI,12-01-2024,,Pending,12,Stock Holding Corporation of India Limited,SEBI,23-06-2026
+100010001602024,0162/2024,SEBI,29-01-2024,05-03-2025,Dispose,15,Santosh Ramnath gade,SEBI,23-06-2026
+100010001612024,0163/2024,SEBI,22-02-2024,05-03-2025,Dispose,5,Santosh Ramnath gade,SEBI,23-06-2026
+100010003432024,0164/2024,SEBI,05-01-2024,13-03-2024,Dispose,1,Mr. Yogendra J. Prajapati,Securities and Exchange Board of India,23-06-2026
+100010003442024,0165/2024,SEBI,05-01-2024,13-03-2024,Dispose,1,Nikunj Dinesh Soni,Securities and Exchange Board of India,23-06-2026
+100010003452024,0166/2024,SEBI,05-01-2024,13-03-2024,Dispose,1,Manthan Rajendrabhai Modi,Securities and Exchange Board of India,23-06-2026
+100010001622024,0167/2024,SEBI,05-01-2024,13-03-2024,Dispose,1,Nilesh J. Prajapati,Securities and Exchange Board of India,23-06-2026
+100010003462024,0168/2024,SEBI,05-01-2024,13-03-2024,Dispose,1,Ms. Manisha Rajendra Modi,Securities and Exchange Board of India,23-06-2026
+100010001632024,0169/2024,SEBI,05-01-2024,13-03-2024,Dispose,1,Mr. Bimesh Arvindbhai Jani,Securities and Exchange Board of India,23-06-2026
+100010001642024,0170/2024,SEBI,12-01-2024,13-03-2024,Dispose,1,Ankit Rajeshbhai Rajput,Securities and Exchange Board of India,23-06-2026
+100010001652024,0171/2024,SEBI,12-01-2024,13-03-2024,Dispose,1,Dipakkumar Rajaram Joshi,Securities and Exchange Board of India,23-06-2026
+100010001662024,0172/2024,SEBI,17-01-2024,13-03-2024,Dispose,1,Gaurang Pathak,Securities and Exchange Board of India,23-06-2026
+100010001672024,0173/2024,SEBI,11-01-2024,15-04-2024,Dispose,2,Dynamic Commodities Private Limited,Securities and Exchange Board of India,23-06-2026
+100010001682024,0174/2024,SEBI,16-01-2024,15-04-2024,Dispose,2,Goldmine Commodities Private Limited,Securities and Exchange Board of India,23-06-2026
+100010001692024,0175/2024,SEBI,16-02-2024,15-04-2024,Dispose,2,Intellect Commodities Private Limited,Securities and Exchange Board of India,23-06-2026
+100010001702024,0176/2024,SEBI,17-01-2024,15-04-2024,Dispose,2,Almondz Commodities Private Limited,Securities and Exchange Board of India,23-06-2026
+100010001712024,0177/2024,SEBI,23-01-2024,,Pending,12,Gulabchand Agrawal,SEBI,23-06-2026
+100010001722024,0178/2024,SEBI,23-01-2024,,Pending,18,Hindustan Foods Limited,BSE Limited,23-06-2026
+100010001732024,0179/2024,SEBI,02-02-2024,15-04-2024,Dispose,2,P.C.S. Commodities Private Limited,Securities and Exchange Board of India,23-06-2026
+100010001742024,0180/2024,SEBI,17-02-2024,15-04-2024,Dispose,2,Fort Comtrade Private Limited,Securities and Exchange Board of India,23-06-2026
+100010001752024,0181/2024,SEBI,26-02-2024,05-03-2024,Dispose,1,Rainbow Commodity & Derivatives Private Limited,Securities and Exchange Board of India,23-06-2026
+100010001762024,0182/2024,SEBI,04-03-2024,05-12-2025,Dispose,23,Catalyst Trusteeship Limited,SEBI,23-06-2026
+100010001772024,0183/2024,SEBI,19-01-2024,,Pending,3,Savita Satish Gowda,SEBI,23-06-2026
+100010001782024,0184/2024,SEBI,09-02-2024,05-12-2025,Dispose,23,ACME Resorces Limited,BSE Limited,23-06-2026
+100010001792024,0185/2024,SEBI,23-01-2024,,Pending,17,Mr. Anil Harish,SEBI,23-06-2026
+100010001802024,0186/2024,SEBI,14-02-2024,07-10-2025,Dispose,16,Mr. Rakesh Dhingra,SEBI,23-06-2026
+100010001812024,0187/2024,SEBI,25-01-2024,,Pending,5,Saras Developers Private Limited,SEBI,23-06-2026
+100010001822024,0188/2024,SEBI,29-01-2024,22-10-2024,Dispose,6,Chetan Sukhdev Pandit,Securities and Exchange Board of India,23-06-2026
+100010001832024,0189/2024,SEBI,02-03-2024,14-06-2024,Dispose,4,Prahalad Vithaldas Panchal,Securities and Exchange Board of India,23-06-2026
+100010001842024,0190/2024,SEBI,14-03-2024,14-06-2024,Dispose,4,Kalpana H. Shah,Securities and Exchange Board of India,23-06-2026
+100010001852024,0191/2024,SEBI,21-02-2024,19-06-2025,Dispose,19,Amit Securities Limited,BSE Limited,23-06-2026
+100010001862024,0192/2024,SEBI,31-01-2024,08-05-2025,Dispose,10,Tunav Food Products LLP,SEBI,23-06-2026
+100010001872024,0193/2024,SEBI,31-01-2024,15-07-2024,Dispose,2,Ankit Agarwal,SEBI,23-06-2026
+100010001882024,0194/2024,SEBI,27-02-2024,15-07-2024,Dispose,2,SWG Consumer Care Limited,SEBI,23-06-2026
+100010001892024,0195/2024,SEBI,27-02-2024,15-07-2024,Dispose,2,Viren Shelters LLP,SEBI,23-06-2026
+100010001902024,0196/2024,SEBI,27-02-2024,15-07-2024,Dispose,2,Solex Commercial & Credit Private Limited,SEBI,23-06-2026
+100010001912024,0197/2024,SEBI,27-02-2024,15-07-2024,Dispose,2,Omprakash Agarwal HUF,SEBI,23-06-2026
+100010001922024,0198/2024,SEBI,27-02-2024,15-07-2024,Dispose,2,Dr. Omprakash Agarwal,SEBI,23-06-2026
+100010001932024,0199/2024,SEBI,27-02-2024,15-07-2024,Dispose,2,SWG Industries Limited,SEBI,23-06-2026
+100010001942024,0200/2024,SEBI,28-12-2023,,Pending,9,Highbrow Market Research Private Limited,SEBI,23-06-2026
+100010001952024,0201/2024,SEBI,28-12-2023,,Pending,6,Highbrow Market Research Private Limited,SEBI,23-06-2026
+100010003732024,0202/2024,SEBI,15-03-2024,,Pending,13,Vedanta Limited,SEBI,23-06-2026
+100010001962024,0203/2024,SEBI,27-01-2024,,Pending,26,Arun Panchariya,SEBI,23-06-2026
+100010001972024,0204/2024,SEBI,27-01-2024,,Pending,9,Arun Panchariya,SEBI,23-06-2026
+100010001982024,0205/2024,SEBI,27-01-2024,,Pending,9,Arun Panchariya,SEBI,23-06-2026
+100010001992024,0206/2024,SEBI,27-01-2024,10-12-2025,Dispose,8,Arun Panchariya,SEBI,23-06-2026
+100010003882024,0207/2024,SEBI,26-01-2024,09-10-2025,Dispose,13,Birla Capital and Financial Services Limited,BSE Limited,23-06-2026
+100010002002024,0208/2024,SEBI,05-02-2024,,Pending,25,Balasore Alloys Limited,BSE Limited,23-06-2026
+100010002012024,0209/2024,SEBI,31-01-2024,02-04-2024,Dispose,1,Aditya Commodities &  Derivatives Private Limited,Securities and Exchange Board of India,23-06-2026
+100010002022024,0210/2024,SEBI,17-01-2024,,Pending,24,Mr. B. Ramalinga Raju,SEBI,23-06-2026
+100010002032024,0211/2024,SEBI,17-01-2024,,Pending,4,Mr. B. Rama Raju,SEBI,23-06-2026
+100010002042024,0212/2024,SEBI,17-01-2024,,Pending,4,Mr. B. Suryanarayana Raju,SEBI,23-06-2026
+100010002052024,0213/2024,SEBI,17-01-2024,,Pending,5,SRSR Holding Private Limited,SEBI,23-06-2026
+100010002062024,0214/2024,SEBI,12-01-2024,,Pending,6,V. Srinivasa,SEBI,23-06-2026
+100010002072024,0215/2024,SEBI,16-01-2024,,Pending,5,G. Ramakrishna,SEBI,23-06-2026
+100010002082024,0216/2024,SEBI,08-02-2024,,Pending,6,Marwadi Shares and Finance Limited,NSEIL,23-06-2026
+100010002092024,0217/2024,SEBI,02-02-2024,,Pending,21,Mr. Sham Sunder Dhawan,SEBI,23-06-2026
+100010002102024,0218/2024,SEBI,05-02-2024,,Pending,9,Akhter Aziz Siddiqui,SEBI,23-06-2026
+100010002112024,0219/2024,SEBI,09-02-2024,,Pending,7,Gokul Solutions Limited,SEBI,23-06-2026
+100010002122024,0220/2024,SEBI,21-02-2024,,Pending,6,Arrowline Distributors Private Limited,SEBI,23-06-2026
+100010002132024,0221/2024,SEBI,22-02-2024,,Pending,6,Metrocity Suppliers Private Limited,SEBI,23-06-2026
+100010002142024,0222/2024,SEBI,14-03-2024,,Pending,6,Sourav Nursing Home Private Limited,SEBI,23-06-2026
+100010002152024,0223/2024,SEBI,14-03-2024,,Pending,6,Sourav Builders Private Limited,SEBI,23-06-2026
+100010002162024,0224/2024,SEBI,14-03-2024,,Pending,6,Sourav Management Private Limited,SEBI,23-06-2026
+100010002172024,0225/2024,SEBI,14-02-2024,18-09-2025,Dispose,9,Maheshwari Datamatics Private Limited,SEBI,23-06-2026
+100010002182024,0226/2024,SEBI,05-01-2024,08-05-2024,Dispose,5,Indrani Gupta,Securities and Exchange Board of India,23-06-2026
+100010002192024,0227/2024,SEBI,22-02-2024,13-06-2024,Dispose,3,Shrenil L. Zaveri,Securities and Exchange Board of India,23-06-2026
+100010002202024,0228/2024,SEBI,14-03-2024,07-08-2024,Dispose,7,Pinky Bhandari,Securities and Exchange Board of India,23-06-2026
+100010002212024,0229/2024,SEBI,23-03-2024,,Pending,9,Harinder Kumar Sahu,SEBI,23-06-2026
+100010002222024,0230/2024,SEBI,19-03-2024,,Pending,31,Farm Silo Tech LLP,SEBI,23-06-2026
+100010002232024,0231/2024,SEBI,26-03-2024,,Pending,18,Banhem Stock Broking Privatet Limited,SEBI,23-06-2026
+100010002242024,0232/2024,SEBI,30-03-2024,15-10-2025,Dispose,28,Aliens Developers Private Limited,BSE Limited,23-06-2026
+100010002252024,0233/2024,SEBI,02-04-2024,27-04-2026,Dispose,16,Kotak Alternate Asset Manager limited,SEBI,23-06-2026
+100010002262024,0234/2024,SEBI,02-04-2024,27-04-2026,Dispose,11,Kotak Seaf India Fund,SEBI,23-06-2026
+100010002272024,0235/2024,SEBI,03-04-2024,27-04-2026,Dispose,9,Kotak Mahindra Trusteeship Services Limited,SEBI,23-06-2026
+100010002282024,0236/2024,SEBI,01-04-2024,30-07-2024,Dispose,6,Vikas Garg,Securities and Exchange Board of India,23-06-2026
+100010002292024,0237/2024,SEBI,05-04-2024,,Pending,13,M/s. Mideast Integrated Steels Limited,SEBI,23-06-2026
+100010002302024,0238/2024,SEBI,23-01-2024,22-07-2024,Dispose,7,Sanjay Kumar Kanoria,BSE Limited,23-06-2026
+100010002312024,0239/2024,SEBI,21-03-2024,13-06-2024,Dispose,5,Octagon Merchants Private Limited,Securities and Exchange Board of India,23-06-2026
+100010002322024,0240/2024,SEBI,15-04-2024,13-06-2024,Dispose,3,N.L.Goenka & Sons HUF,Securities and Exchange Board of India,23-06-2026
+100010002332024,0241/2024,SEBI,02-04-2024,,Pending,8,Kaushal Chandarana,SEBI,23-06-2026
+100010002342024,0242/2024,SEBI,16-04-2024,13-06-2024,Dispose,5,Manish Gupta,Securities and Exchange Board of India,23-06-2026
+100010002352024,0243/2024,SEBI,23-05-2022,13-09-2024,Dispose,9,Aman Kumar,Securities and Exchange Board of India,23-06-2026
+100010002362024,0244/2024,SEBI,25-01-2024,01-08-2025,Dispose,13,Hittco Tools Limited,BSE Limited,23-06-2026
+100010002372024,0245/2024,SEBI,14-02-2024,17-06-2026,Dispose,14,Chikita A. Mehta,NSEIL,23-06-2026
+100010002382024,0246/2024,SEBI,13-02-2024,24-09-2025,Dispose,12,Nithin Raj,SEBI,23-06-2026
+100010002392024,0247/2024,SEBI,19-02-2024,05-03-2025,Dispose,6,Santosh Ramnath Gade,SEBI,23-06-2026
+100010002402024,0248/2024,SEBI,20-02-2024,,Pending,5,Share India Securities Limited,NSEIL,23-06-2026
+100010002412024,0249/2024,SEBI,20-02-2024,,Pending,3,Adroit Financial Services Private Limited,NSEIL,23-06-2026
+100010002422024,0250/2024,SEBI,20-02-2024,,Pending,3,Pace Stock Broking Services Private Limited,NSEIL,23-06-2026
+100010002432024,0251/2024,SEBI,21-02-2024,,Pending,7,Hitender Malhotra,SEBI,23-06-2026
+100010002442024,0252/2024,SEBI,23-02-2024,,Pending,15,R. K. Stockholding Private Limited,BSE Limited,23-06-2026
+100010002452024,0253/2024,SEBI,27-02-2024,,Pending,13,Praveen Kumar Jain,BSE Limited,23-06-2026
+100010002462024,0254/2024,SEBI,29-02-2024,,Pending,12,Ekta Mittal,SEBI,23-06-2026
+100010002472024,0255/2024,SEBI,04-08-2023,03-05-2024,Dispose,3,Lipika Bhadury,Securities and Exchange Board of India,23-06-2026
+100010002482024,0256/2024,SEBI,21-12-2023,16-05-2024,Dispose,5,Viidya Sudhir Moravekar,Securities and Exchange Board of India,23-06-2026
+100010002492024,0257/2024,SEBI,05-03-2024,23-04-2024,Dispose,2,Indovision Commodities Limited,Securities and Exchange Board of India,23-06-2026
+100010002502024,0258/2024,SEBI,06-04-2024,22-05-2024,Dispose,5,Madhyarn Agrivet lndustries Limited,Securities and Exchange Board of India,23-06-2026
+100010002512024,0259/2024,SEBI,02-04-2024,13-06-2024,Dispose,3,ICA International Private Limited,Securities and Exchange Board of India,23-06-2026
+100010002522024,0260/2024,SEBI,08-04-2024,13-06-2024,Dispose,2,Shri Krishan Goyal HUF,Securities and Exchange Board of India,23-06-2026
+100010002532024,0261/2024,SEBI,10-04-2024,13-06-2024,Dispose,2,Vivek Goel HUF,Securities and Exchange Board of India,23-06-2026
+100010002542024,0262/2024,SEBI,15-04-2024,13-06-2024,Dispose,3,Armour Commotrade Private Limited,Securities and Exchange Board of India,23-06-2026
+100010002552024,0263/2024,SEBI,16-04-2024,13-06-2024,Dispose,3,U.S.G. Holdings Private Limited,Securities and Exchange Board of India,23-06-2026
+100010002582024,0264/2024,SEBI,20-04-2024,13-06-2024,Dispose,3,Ajoy Kumar Kejriwal HUF,Securities and Exchange Board of India,23-06-2026
+100010002592024,0265/2024,SEBI,20-04-2024,13-06-2024,Dispose,3,Gopal Kejriwal HUF,Securities and Exchange Board of India,23-06-2026
+100010002602024,0266/2024,SEBI,20-04-2024,13-06-2024,Dispose,3,Manju Devi Kejriwal,Securities and Exchange Board of India,23-06-2026
+100010002612024,0267/2024,SEBI,20-04-2024,13-06-2024,Dispose,3,Pawan Kumar Kejriwal HUF,Securities and Exchange Board of India,23-06-2026
+100010002622024,0268/2024,SEBI,23-04-2024,13-06-2024,Dispose,3,Seema Agarwal,Securities and Exchange Board of India,23-06-2026
+100010002632024,0269/2024,SEBI,12-04-2024,13-06-2024,Dispose,3,Flute Developers Private Limited,Securities and Exchange Board of India,23-06-2026
+100010002642024,0270/2024,SEBI,24-04-2024,05-07-2024,Dispose,8,Chaitya Financial Serivices,National Stock Exchange Of India Limited,23-06-2026
+100010002652024,0271/2024,SEBI,24-04-2024,05-07-2024,Dispose,6,Prachi Krunal Shah,National Stock Exchange Of India Limited,23-06-2026
+100010002662024,0272/2024,SEBI,24-04-2024,13-06-2024,Dispose,3,Hemant Dungarashi Shah HUF,Securities and Exchange Board of India,23-06-2026
+100010002672024,0273/2024,SEBI,24-04-2024,13-06-2024,Dispose,3,Kamala Agarwal,Securities and Exchange Board of India,23-06-2026
+100010002682024,0274/2024,SEBI,12-03-2024,,Pending,8,Mr. Bharat Raj Punj,SEBI,23-06-2026
+100010002692024,0275/2024,SEBI,12-03-2024,,Pending,8,Ms. Bindu Dogra,SEBI,23-06-2026
+100010002702024,0276/2024,SEBI,03-04-2024,,Pending,5,KIFS Trade Capital Private Limited,NSEIL,23-06-2026
+100010002712024,0277/2024,SEBI,05-04-2024,,Pending,5,Eureka Stock And Share Broking Services Limited,NSEIL,23-06-2026
+100010002722024,0278/2024,SEBI,26-04-2024,01-05-2024,Dispose,2,Kamal Kumar,Securities and Exchange Board of India,23-06-2026
+100010002732024,0279/2024,SEBI,27-04-2024,01-05-2024,Dispose,1,Adesh Broking House Private Limited,Securities and Exchange Board of India,23-06-2026
+100010002742024,0280/2024,SEBI,26-04-2024,01-05-2024,Dispose,1,Satish Kumar HUF,Securities and Exchange Board of India,23-06-2026
+100010001212024,0281/2024,SEBI,26-04-2024,01-05-2024,Dispose,1,Sanjeev Mittal HUF,Securities and Exchange Board of India,23-06-2026
+100010002752024,0282/2024,SEBI,29-04-2024,14-05-2024,Dispose,2,Sunita Agarwal,Securities and Exchange Board of India,23-06-2026
+100010002762024,0283/2024,SEBI,29-04-2024,01-05-2024,Dispose,1,Bijalbhai Merubhai Tramta,Securities and Exchange Board of India,23-06-2026
+100010002792024,0284/2024,SEBI,24-04-2024,01-05-2024,Dispose,1,Brajesh Kumar Gupta HUF,Securities and Exchange Board of India,23-06-2026
+100010002802024,0285/2024,SEBI,24-04-2024,01-05-2024,Dispose,1,Jyotiben Prakashkumar Shah,Securities and Exchange Board of India,23-06-2026
+100010002812024,0286/2024,SEBI,25-04-2024,01-05-2024,Dispose,1,Sweety Mikhil Latwala,Securities and Exchange Board of India,23-06-2026
+100010002822024,0287/2024,SEBI,04-04-2024,14-05-2024,Dispose,2,Nilesh Krushna Palande,Securities and Exchange Board of India,23-06-2026
+100010002832024,0288/2024,SEBI,04-04-2024,14-05-2024,Dispose,2,Nilesh Krushna Palande,Securities and Exchange Board of India,23-06-2026
+100010003222024,0289/2024,SEBI,30-04-2024,02-05-2024,Dispose,2,Sonam Dipesh Vardhan,Securities and Exchange Board of India,23-06-2026
+100010002842024,0290/2024,SEBI,30-04-2024,02-05-2024,Dispose,2,Shri Vinay Kumar jain,Securities and Exchange Board of India,23-06-2026
+100010002852024,0291/2024,SEBI,30-04-2024,02-05-2024,Dispose,2,Shah Keyur Maheshbhai HUF,Securities and Exchange Board of India,23-06-2026
+100010002862024,0292/2024,SEBI,30-04-2024,02-05-2024,Dispose,2,Kiran Rasiklal Mehta,Securities and Exchange Board of India,23-06-2026
+100010002872024,0293/2024,SEBI,22-04-2024,03-05-2024,Dispose,1,Incubators Commodities Pvt.Ltd.,Securities and Exchange Board of India,23-06-2026
+100010002882024,0294/2024,SEBI,18-04-2024,06-05-2024,Dispose,1,Krishna Kumar Rungta HUF,Securities and Exchange Board of India,23-06-2026
+100010002892024,0295/2024,SEBI,30-04-2024,06-05-2024,Dispose,1,Sangit Uddhav Chaudhari,Securities and Exchange Board of India,23-06-2026
+100010002902024,0296/2024,SEBI,30-04-2024,06-05-2024,Dispose,1,Suresh Maheshwari,Securities and Exchange Board of India,23-06-2026
+100010002912024,0297/2024,SEBI,02-05-2024,06-05-2024,Dispose,1,Sureshine Vintrade Pvt.Ltd.,Securities and Exchange Board of India,23-06-2026
+100010002922024,0298/2024,SEBI,02-05-2024,05-08-2024,Dispose,4,Gourav Khandelwal,Securities and Exchange Board of India,23-06-2026
+100010002932024,0299/2024,SEBI,18-03-2024,15-05-2024,Dispose,4,OPG Securities Private Limited,SEBI,23-06-2026
+100010002942024,0300/2024,SEBI,08-04-2024,08-05-2024,Dispose,1,Achievers Commercial Pvt Ltd.,Securities and Exchange Board of India,23-06-2026
+100010002952024,0301/2024,SEBI,29-04-2024,08-05-2024,Dispose,1,Raisoni Securities Pvt. Ltd.,Securities and Exchange Board of India,23-06-2026
+100010002962024,0302/2024,SEBI,05-05-2024,08-05-2024,Dispose,2,Umesh Jayantilal Desai,Securities and Exchange Board of India,23-06-2026
+100010003102024,0303/2024,SEBI,26-04-2024,07-05-2024,Dispose,1,Kanishk Chowdhary,Securities and Exchange Board of India,23-06-2026
+100010002972024,0304/2024,SEBI,29-04-2024,07-05-2024,Dispose,1,Noble Tradelink Private Limited,Securities and Exchange Board of India,23-06-2026
+100010002982024,0305/2024,SEBI,05-05-2024,08-05-2024,Dispose,1,Mansi Ramani,Securities and Exchange Board of India,23-06-2026
+100010002992024,0306/2024,SEBI,04-05-2024,08-05-2024,Dispose,1,Daulat Ram,Securities and Exchange Board of India,23-06-2026
+100010003002024,0307/2024,SEBI,04-05-2024,08-05-2024,Dispose,1,Mittal Kaushik Adhina,Securities and Exchange Board of India,23-06-2026
+100010003012024,0308/2024,SEBI,26-04-2024,,Pending,20,Rohit  Mankotia,SEBI,23-06-2026
+100010003022024,0309/2024,SEBI,03-04-2024,09-05-2024,Dispose,1,Shilpa Chabra,Securities and Exchange Board of India,23-06-2026
+100010003032024,0310/2024,SEBI,03-04-2024,09-05-2024,Dispose,1,Sawaria Surendra Kumar,Securities and Exchange Board of India,23-06-2026
+100010003092024,0311/2024,SEBI,09-04-2024,10-07-2024,Dispose,3,Pradip Kumar Sureka,Securities and Exchange Board of India,23-06-2026
+100010003112024,0312/2024,SEBI,19-04-2024,09-05-2024,Dispose,1,Navita Agarwal,Securities and Exchange Board of India,23-06-2026
+100010003052024,0313/2024,SEBI,07-05-2024,09-05-2024,Dispose,2,Sushila Devi Surana,Securities and Exchange Board of India,23-06-2026
+100010003122024,0314/2024,SEBI,07-05-2024,21-05-2024,Dispose,1,N.K. Agarwal And Others HUF,Securities and Exchange Board of India,23-06-2026
+100010003082024,0315/2024,SEBI,08-05-2024,09-05-2024,Dispose,2,Hooghly Jute Mills,Securities and Exchange Board of India,23-06-2026
+100010003062024,0316/2024,SEBI,08-05-2024,09-05-2024,Dispose,2,Pushpanjali Intrade Private Limited,Securities and Exchange Board of India,23-06-2026
+100010003132024,0317/2024,SEBI,19-12-2023,10-05-2024,Dispose,2,Kritika Chowdhary,Securities and Exchange Board of India,23-06-2026
+100010003142024,0318/2024,SEBI,19-12-2023,10-05-2024,Dispose,2,Kanta Chowdhary,Securities and Exchange Board of India,23-06-2026
+100010003072024,0319/2024,SEBI,08-05-2024,13-05-2024,Dispose,2,Pushkar Family Trust,Securities and Exchange Board of India,23-06-2026
+100010003152024,0320/2024,SEBI,19-04-2024,10-05-2024,Dispose,1,Aakansha Trexim Private Limited,Securities and Exchange Board of India,23-06-2026
+100010003162024,0321/2024,SEBI,08-05-2024,10-05-2024,Dispose,1,Shah Dhaval Surendrabhai- HUF,Securities and Exchange Board of India,23-06-2026
+100010003172024,0322/2024,SEBI,08-05-2024,10-05-2024,Dispose,1,Pushpa Golechha,Securities and Exchange Board of India,23-06-2026
+100010003182024,0323/2024,SEBI,08-05-2024,05-08-2024,Dispose,4,Nareshkumar Gordanbhai Panchal,Securities and Exchange Board of India,23-06-2026
+100010003192024,0324/2024,SEBI,08-05-2024,10-05-2024,Dispose,1,Pawanputra Commosales Private Limited,Securities and Exchange Board of India,23-06-2026
+100010003202024,0325/2024,SEBI,24-04-2024,10-05-2024,Dispose,1,Gharana Distributors Private Limited,Securities and Exchange Board of India,23-06-2026
+100010003232024,0326/2024,SEBI,20-04-2024,,Pending,22,Zarir Rumi Patel,NSEIL,23-06-2026
+100010003242024,0327/2024,SEBI,22-04-2024,,Pending,4,Ashish Ravindra Rao,NSEIL,23-06-2026
+100010003292024,0328/2024,SEBI,13-05-2024,17-05-2024,Dispose,2,P.V.R. MURTHY,Securities and Exchange Board of India,23-06-2026
+100010003282024,0329/2024,SEBI,13-05-2024,22-05-2024,Dispose,3,Linde India Ltd,Securities and Exchange Board of India,23-06-2026
+100010003272024,0330/2024,SEBI,06-05-2024,28-08-2024,Dispose,9,Kulin Nalinkant Shah,BSE Limited,23-06-2026
+100010003262024,0331/2024,SEBI,14-05-2024,,Pending,11,Manpasand Beverages Limited,SEBI,23-06-2026
+100010003252024,0332/2024,SEBI,20-11-2023,17-05-2024,Dispose,1,Indian Optics Private Limited,Securities and Exchange Board of India,23-06-2026
+100010003402024,0333/2024,SEBI,13-05-2024,21-05-2024,Dispose,1,Kapil Taneja,Securities and Exchange Board of India,23-06-2026
+100010003392024,0334/2024,SEBI,13-05-2024,21-05-2024,Dispose,1,Kapil Taneja HUF,Securities and Exchange Board of India,23-06-2026
+100010003382024,0335/2024,SEBI,13-05-2024,21-05-2024,Dispose,1,Chandra Praksh Taneja HUF,Securities and Exchange Board of India,23-06-2026
+100010003372024,0336/2024,SEBI,13-05-2024,21-05-2024,Dispose,1,Ankur Taneja HUF,Securities and Exchange Board of India,23-06-2026
+100010003362024,0337/2024,SEBI,16-05-2024,21-05-2024,Dispose,1,Dhanshakti Merchantile Pvt. Ltd.,Securities and Exchange Board of India,23-06-2026
+100010003352024,0338/2024,SEBI,16-05-2024,,Pending,7,Concord Vinimay Pvt. Ltd.,SEBI,23-06-2026
+100010003342024,0339/2024,SEBI,09-05-2024,21-05-2024,Dispose,1,Prashant Chhabra HUF,Securities and Exchange Board of India,23-06-2026
+100010003332024,0340/2024,SEBI,11-05-2024,21-05-2024,Dispose,1,Pragma Suppliers Pvt. Ltd.,Securities and Exchange Board of India,23-06-2026
+100010003422024,0341/2024,SEBI,15-05-2024,21-05-2024,Dispose,1,Basant Kumar Sanganeria,Securities and Exchange Board of India,23-06-2026
+100010003412024,0342/2024,SEBI,20-05-2024,22-05-2024,Dispose,2,Jai Maa Sharda Marketing Pvt. Ltd.,Securities and Exchange Board of India,23-06-2026
+100010003322024,0343/2024,SEBI,21-05-2024,22-05-2024,Dispose,2,Balbhadra Trading Pvt. Ltd.,Securities and Exchange Board of India,23-06-2026
+100010003312024,0344/2024,SEBI,18-05-2024,22-05-2024,Dispose,2,Priya Agarwal,Securities and Exchange Board of India,23-06-2026
+100010003472024,0345/2024,SEBI,10-05-2024,10-06-2024,Dispose,1,Rajendra Kumar Kandoi,Securities and Exchange Board of India,23-06-2026
+100010003482024,0346/2024,SEBI,03-06-2024,10-06-2024,Dispose,1,Vineeta Rani,Securities and Exchange Board of India,23-06-2026
+100010003492024,0347/2024,SEBI,03-06-2024,10-06-2024,Dispose,1,Jagdish Mangalchand Shah HUF,Securities and Exchange Board of India,23-06-2026
+100010003502024,0348/2024,SEBI,31-05-2024,10-06-2024,Dispose,1,Samrat Finvestors Pvt Ltd,Securities and Exchange Board of India,23-06-2026
+100010003512024,0349/2024,SEBI,31-05-2024,10-06-2024,Dispose,1,Bajrang Lal Dalmia HUF,Securities and Exchange Board of India,23-06-2026
+100010003522024,0350/2024,SEBI,04-06-2024,10-06-2024,Dispose,1,Chandrani Dutta,Securities and Exchange Board of India,23-06-2026
+100010003532024,0351/2024,SEBI,24-05-2024,10-06-2024,Dispose,1,Shashi Agarwala,Securities and Exchange Board of India,23-06-2026
+100010003542024,0352/2024,SEBI,29-05-2024,10-06-2024,Dispose,1,Neha Agarwal,Securities and Exchange Board of India,23-06-2026
+100010003552024,0353/2024,SEBI,10-04-2024,,Pending,3,Pradeep Advani,NSEIL,23-06-2026
+100010003562024,0354/2024,SEBI,04-06-2024,10-06-2024,Dispose,1,Karwa Securities Limited,Securities and Exchange Board of India,23-06-2026
+100010003572024,0355/2024,SEBI,24-05-2024,10-06-2024,Dispose,1,RVL Securities Private Limited,Securities and Exchange Board of India,23-06-2026
+100010003582024,0356/2024,SEBI,24-05-2024,10-06-2024,Dispose,1,Janasahayog Hire Purchase co. India Private limited,Securities and Exchange Board of India,23-06-2026
+100010003592024,0357/2024,SEBI,03-06-2024,10-06-2024,Dispose,1,Survi Dealers Private Limited,Securities and Exchange Board of India,23-06-2026
+100010003602024,0358/2024,SEBI,24-05-2024,10-06-2024,Dispose,1,Sweety Sanghi,Securities and Exchange Board of India,23-06-2026
+100010003612024,0359/2024,SEBI,07-06-2024,10-06-2024,Dispose,1,Mr. Nakul Ashok Jain,Securities and Exchange Board of India,23-06-2026
+100010003622024,0360/2024,SEBI,06-06-2024,10-06-2024,Dispose,1,Kamna Housing Private Limited,Securities and Exchange Board of India,23-06-2026
+100010003632024,0361/2024,SEBI,06-06-2024,10-06-2024,Dispose,1,Shivsakti Vyapaar Private Limited,Securities and Exchange Board of India,23-06-2026
+100010003642024,0362/2024,SEBI,02-05-2024,10-06-2024,Dispose,1,Ms. Namita Rastogi,Securities and Exchange Board of India,23-06-2026
+100010003652024,0363/2024,SEBI,02-05-2024,10-06-2024,Dispose,1,Mr. Vaibhav Rastogi,Securities and Exchange Board of India,23-06-2026
+100010003662024,0364/2024,SEBI,21-05-2024,10-06-2024,Dispose,1,Shweta Thakkar,Securities and Exchange Board of India,23-06-2026
+100010003672024,0365/2024,SEBI,07-06-2024,10-06-2024,Dispose,1,Richa Sharma,Securities and Exchange Board of India,23-06-2026
+100010003682024,0366/2024,SEBI,07-06-2024,10-06-2024,Dispose,1,Bina Sharma,Securities and Exchange Board of India,23-06-2026
+100010003692024,0367/2024,SEBI,07-06-2024,10-06-2024,Dispose,1,Brijbhumi Dealer P Ltd,Securities and Exchange Board of India,23-06-2026
+100010003702024,0368/2024,SEBI,18-03-2024,26-09-2024,Dispose,7,Shri Dilip Kumar Gangopadhyay,Securities and Exchange Board of India,23-06-2026
+100010003712024,0369/2024,SEBI,11-06-2024,,Pending,27,Dream Valley Barter Private Limited,SEBI,23-06-2026
+100010003722024,0370/2024,SEBI,06-06-2024,,Pending,16,Arrowline Distributors Private Limited,SEBI,23-06-2026
+100010003742024,0371/2024,SEBI,14-06-2024,11-12-2024,Dispose,14,Rajib Kumar Mishra,Securities and Exchange Board of India,23-06-2026
+100010003752024,0372/2024,SEBI,17-06-2024,12-09-2024,Dispose,3,OPG Securities Private Limited,Securities and Exchange Board of India,23-06-2026
+100010003872024,0373/2024,SEBI,17-06-2024,09-10-2025,Dispose,15,Mr. Pardeep Kumar Aggarwal,SEBI,23-06-2026
+100010003782024,0374/2024,SEBI,13-05-2024,11-07-2024,Dispose,2,Geeta Jaswal,Securities and Exchange Board of India,23-06-2026
+100010003812024,0375/2024,SEBI,07-05-2024,,Pending,16,Maplle Infraprojects Limited,BSE Limited,23-06-2026
+100010003792024,0376/2024,SEBI,12-06-2024,,Pending,11,Farm Silo Tech LLP,SEBI,23-06-2026
+100010003802024,0377/2024,SEBI,18-06-2024,09-07-2024,Dispose,2,Jindal Saw Limited,National Stock Exchange Of India Limited,23-06-2026
+100010003822024,0378/2024,SEBI,22-05-2024,,Pending,14,Mrs. Anjlee Prakash,BSE Limited,23-06-2026
+100010003832024,0379/2024,SEBI,21-06-2024,,Pending,5,Suman Stock Advisory Private Limited,SEBI,23-06-2026
+100010003842024,0380/2024,SEBI,21-06-2024,,Pending,5,Alishan Merchants Private Limited,SEBI,23-06-2026
+100010003852024,0381/2024,SEBI,22-06-2024,06-12-2024,Dispose,6,CHL Stock Concepts Pvt. Ltd.,Securities and Exchange Board of India,23-06-2026
+100010003862024,0382/2024,SEBI,26-06-2024,21-08-2025,Dispose,11,Sanjib Hirendra Chakraborty,SEBI,23-06-2026
+100010003892024,0383/2024,SEBI,03-07-2024,,Pending,0,Sharekhan Ltd,Multi commodity Exchange of India limited,23-06-2026
+100010003902024,0384/2024,SEBI,10-06-2024,,Pending,15,Achin Kumar Roy,SEBI,23-06-2026
+100010003942024,0388/2024,SEBI,03-07-2024,,Pending,3,5Paisa Capital Limited,Multi commodity Exchange of India limited,23-06-2026
+100010003982024,0392/2024,SEBI,03-07-2024,,Pending,11,TIL Limited,SEBI,23-06-2026
+100010004032024,0396/2024,SEBI,06-07-2024,14-01-2026,Dispose,21,Rajneesh Kumar,SEBI,23-06-2026
+100010004022024,0400/2024,SEBI,17-07-2024,,Pending,13,Balachandran Thinniam Venkatraman,SEBI,23-06-2026
+100010004082024,0404/2024,SEBI,26-07-2024,,Pending,12,Nimbus Food Industries Ltd.,BSE Limited,23-06-2026
+100010004142024,0408/2024,SEBI,23-03-2024,,Pending,2,Ajithkumar Vasukutta Panicker,NSEIL,23-06-2026
+100010004192024,0412/2024,SEBI,05-04-2024,,Pending,2,Yasmin Desai,NSEIL,23-06-2026
+100010004222024,0416/2024,SEBI,19-03-2024,06-05-2025,Dispose,7,Anirudh Sethi,SEBI,23-06-2026
+100010004252024,0419/2024,SEBI,05-04-2024,01-08-2024,Dispose,1,First Overseas Capital Limited,Securities and Exchange Board of India,23-06-2026
+100010010442023,0423/2024,SEBI,27-12-2023,30-09-2024,Dispose,4,Vemuri Finvest Private Limited,Securities and Exchange Board of India,23-06-2026
+100010004312024,0427/2024,SEBI,18-07-2024,,Pending,6,Sumit Mazumdar,SEBI,23-06-2026
+100010004372024,0431/2024,SEBI,15-03-2024,23-10-2024,Dispose,2,Mrs. Sheila Shekar,Securities and Exchange Board of India,23-06-2026
+100010004402024,0435/2024,SEBI,17-03-2024,,Pending,15,Oxford Industries Limited,BSE Limited,23-06-2026
+100010004442024,0439/2024,SEBI,27-05-2024,,Pending,2,Shiv Marketing and Trading,SEBI,23-06-2026
+100010004482024,0443/2024,SEBI,03-05-2024,,Pending,2,Pooja Wadhawan,SEBI,23-06-2026
+100010004592024,0447/2024,SEBI,09-05-2024,,Pending,12,Evermore Share Broking Pvt Ltd,SEBI,23-06-2026
+100010004632024,0451/2024,SEBI,18-05-2024,,Pending,1,Ulrica Dias,NSEIL,23-06-2026
+100010004672024,0455/2024,SEBI,08-03-2024,,Pending,17,Sadhana Paresh Kariya,SEBI,23-06-2026
+100010004712024,0459/2024,SEBI,07-06-2024,,Pending,11,Yantra Natural Resources Limited,BSE Limited,23-06-2026
+100010004792024,0463/2024,SEBI,14-06-2024,19-02-2026,Dispose,9,Gammon India Ltd.,NSEIL,23-06-2026
+100010004782024,0467/2024,SEBI,24-06-2024,,Pending,12,Money Capital Height Research Investments Advisers Pvt. Ltd.,SEBI,23-06-2026
+100010004542024,0471/2024,SEBI,22-04-2024,,Pending,2,Jigna Bimal Mistry,NSEIL,23-06-2026
+100010004582024,0475/2024,SEBI,25-04-2024,,Pending,5,Mr. M. Suresh Kumar Reddy,SEBI,23-06-2026
+100010004822024,0479/2024,SEBI,02-04-2024,06-08-2025,Dispose,15,Rekhaben Harishkumar Sakariya,SEBI,23-06-2026
+100010004852024,0482/2024,SEBI,02-04-2024,07-08-2025,Dispose,15,Harish Kumar Sakariya,SEBI,23-06-2026
+100010004892024,0486/2024,SEBI,05-04-2024,,Pending,1,Bimla Devi Jindal,SEBI,23-06-2026
+100010004932024,0490/2024,SEBI,11-04-2024,,Pending,1,Narayan Naikare,NSEIL,23-06-2026
+100010004962024,0494/2024,SEBI,27-05-2024,23-01-2025,Dispose,7,Prabhu Steel Industries Limited,SEBI,23-06-2026
+100010005052024,0498/2024,SEBI,20-06-2024,,Pending,13,M/s. Austral Coke and Projects Ltd.,SEBI,23-06-2026
+100010005022024,0502/2024,SEBI,02-07-2024,12-03-2026,Dispose,11,Birla Transasia Carpets Limited,BSE Limited,23-06-2026
+100010005102024,0506/2024,SEBI,03-07-2024,24-09-2024,Dispose,3,Mr. Gourav Jain,Securities and Exchange Board of India,23-06-2026
+100010005142024,0510/2024,SEBI,08-07-2024,,Pending,4,Priyank Prajapati,SEBI,23-06-2026
+100010005162024,0514/2024,SEBI,10-07-2024,,Pending,3,Shibaditya Ghosh,SEBI,23-06-2026
+100010005202024,0518/2024,SEBI,13-07-2024,,Pending,4,Samco Securities Limited,SEBI,23-06-2026
+100010005252024,0522/2024,SEBI,25-07-2024,24-11-2025,Dispose,4,Ashish P. Shah,SEBI,23-06-2026
+100010005342024,0526/2024,SEBI,09-08-2024,,Pending,13,KEMP & Company Ltd,SEBI,23-06-2026
+100010005392024,0530/2024,SEBI,01-08-2024,27-08-2024,Dispose,2,Jainam Commodities Private Limited,Securities and Exchange Board of India,23-06-2026
+100010005432024,0534/2024,SEBI,11-07-2024,23-08-2024,Dispose,1,Ajit Kumar Routh,Securities and Exchange Board of India,23-06-2026
+100010005462024,0538/2024,SEBI,22-05-2024,,Pending,8,Dr. Avinash Chandrakantrao Chavandke,SEBI,23-06-2026
+100010005502024,0542/2024,SEBI,10-04-2024,,Pending,10,Madhukar Dubey,SEBI,23-06-2026
+100010005542024,0546/2024,SEBI,31-07-2024,,Pending,10,Satya Narain Jhunjhunwala And Ors,BSE Limited,23-06-2026
+100010005582024,0550/2024,SEBI,26-08-2024,,Pending,8,Vikas Garg,SEBI,23-06-2026
+100010005682024,0554/2024,SEBI,06-09-2024,13-09-2024,Dispose,2,Tower Research Capital Markets  India Private Limited,Securities and Exchange Board of India,23-06-2026
+100010005642024,0558/2024,SEBI,07-08-2024,09-10-2025,Dispose,5,Raviraj Vahadane,SEBI,23-06-2026
+100010005702024,0562/2024,SEBI,13-09-2024,03-10-2024,Dispose,3,Sangeeta Rathi,Securities and Exchange Board of India,23-06-2026
+100010005742024,0566/2024,SEBI,06-09-2024,17-10-2024,Dispose,2,Jasavantbhai Patel,Securities and Exchange Board of India,23-06-2026
+100010005912024,0570/2024,SEBI,23-09-2024,03-03-2025,Dispose,10,Hexa Tradex Limited,SEBI,23-06-2026
+100010005812024,0574/2024,SEBI,28-06-2024,,Pending,12,Ankush Patidar,SEBI,23-06-2026
+100010005852024,0578/2024,SEBI,09-09-2024,,Pending,4,Mr. Satish Kumar Gupta,SEBI,23-06-2026
+100010005892024,0582/2024,SEBI,10-09-2024,,Pending,5,Asim Dalal,BSE Limited,23-06-2026
+100010005932024,0585/2024,SEBI,28-08-2024,,Pending,9,Sidhant Gupta,SEBI,23-06-2026
+100010005982024,0589/2024,SEBI,06-08-2024,02-09-2025,Dispose,10,Madhukar Dubey,SEBI,23-06-2026
+100010005942024,0593/2024,SEBI,02-10-2024,,Pending,11,A V Commodities,SEBI,23-06-2026
+100010006052024,0597/2024,SEBI,30-08-2024,15-01-2025,Dispose,4,Swati R. Purwar,SEBI,23-06-2026
+100010006092024,0601/2024,SEBI,11-10-2024,21-10-2024,Dispose,2,Kirloskar Oil Engines Limited,Securities and Exchange Board of India,23-06-2026
+100010006132024,0605/2024,SEBI,15-10-2024,21-10-2024,Dispose,1,Kirloskar Ferrous Industries Limited,Securities and Exchange Board of India,23-06-2026
+100010006172024,0609/2024,SEBI,23-08-2024,,Pending,10,Madhukar Dubey,SEBI,23-06-2026
+100010006212024,0613/2024,SEBI,10-10-2024,,Pending,4,Manoj Gupta,SEBI,23-06-2026
+100010006252024,0617/2024,SEBI,11-10-2024,,Pending,4,RJ Texfab Private Limited,SEBI,23-06-2026
+100010006292024,0621/2024,SEBI,10-10-2024,31-07-2025,Dispose,11,Mahendra R. Thacker,BSE Limited,23-06-2026
+100010006332024,0625/2024,SEBI,23-10-2024,,Pending,16,Mayura Nandkishor Attal,SEBI,23-06-2026
+100010006372024,0629/2024,SEBI,30-10-2024,,Pending,20,Royal Orchid Hotels Limited,SEBI,23-06-2026
+100010006412024,0633/2024,SEBI,07-10-2024,,Pending,8,Market Captains Investment Advisor,SEBI,23-06-2026
+100010006482024,0636/2024,SEBI,06-11-2024,11-12-2024,Dispose,7,First Overseas Capital Limited,SEBI,23-06-2026
+100010006492024,0640/2024,SEBI,15-10-2024,,Pending,3,Reliance Unicorn Enterprises Private Limited,SEBI,23-06-2026
+100010006522024,0644/2024,SEBI,25-10-2024,16-04-2026,Dispose,13,Nate Nandha,SEBI,23-06-2026
+100010006592024,0648/2024,SEBI,16-10-2024,,Pending,2,Phi Management Solutions Private Limited,SEBI,23-06-2026
+100010006562024,0652/2024,SEBI,27-05-2024,,Pending,8,Bharat Bhushan,SEBI,23-06-2026
+100010006662024,0656/2024,SEBI,20-10-2024,,Pending,4,Mr. Jigar D. Chaudhari,SEBI,23-06-2026
+100010006682024,0660/2024,SEBI,08-11-2024,05-05-2025,Dispose,16,Spicy Entertainment and Media Limited,BSE Limited,23-06-2026
+100010006722024,0664/2024,SEBI,18-09-2024,,Pending,2,Jalaj Agrawal,SEBI,23-06-2026
+100010006762024,0668/2024,SEBI,08-11-2024,13-02-2025,Dispose,6,Sarang Girish Jhaveri,BSE Limited,23-06-2026
+100010006802024,0672/2024,SEBI,30-10-2024,27-01-2025,Dispose,3,Ashok Kumar Kayan,The Culcutta Stock Exchange Limited,23-06-2026
+100010006842024,0676/2024,SEBI,14-11-2024,10-03-2026,Dispose,12,Anita Agarwal,SEBI,23-06-2026
+100010006882024,0680/2024,SEBI,13-11-2024,,Pending,8,HB STOCKHOLDINGS LTD.,NSEIL,23-06-2026
+100010006932024,0684/2024,SEBI,06-11-2024,,Pending,5,Mr. Shenkey Chaurasia,SEBI,23-06-2026
+100010006972024,0688/2024,SEBI,19-11-2024,14-02-2025,Dispose,7,Sunita Sethia,SEBI,23-06-2026
+100010007022024,0692/2024,SEBI,28-11-2024,17-03-2026,Dispose,12,K.D. Leisures Limited,BSE Limited,23-06-2026
+100010007052024,0695/2024,SEBI,07-11-2024,,Pending,15,Mr.Sanjay Gupta,SEBI,23-06-2026
+100010007082024,0699/2024,SEBI,22-05-2024,,Pending,11,Patel Bharatbhai Keshavlal HUF,SEBI,23-06-2026
+100010007122024,0703/2024,SEBI,28-10-2024,,Pending,27,Chennai Financial Markets & Accountability,SEBI,23-06-2026
+100010007172024,0707/2024,SEBI,15-11-2024,10-03-2026,Dispose,11,Rakesh Kumar Bansal,SEBI,23-06-2026
+100010007232024,0711/2024,SEBI,28-11-2023,15-06-2026,Dispose,13,Sanjay Dwivedi,SEBI,23-06-2026
+100010007212024,0715/2024,SEBI,18-12-2024,,Pending,9,Asif Iqbal Wani,SEBI,23-06-2026
+100010007292024,0719/2024,SEBI,18-12-2024,,Pending,6,Praveen Rastogi,SEBI,23-06-2026
+100010007372024,0723/2024,SEBI,09-11-2024,,Pending,0,Comandur Parthasarathy,SEBI,23-06-2026
+100010003912024,0385/2024,SEBI,08-06-2024,,Pending,10,Anita Kakar Sharma,SEBI,23-06-2026
+100010003922024,0386/2024,SEBI,27-06-2024,22-07-2024,Dispose,1,Sanjay Kumar Kanoria,Securities and Exchange Board of India,23-06-2026
+100010003932024,0387/2024,SEBI,02-07-2024,14-02-2025,Dispose,9,Gogia Capital Services Limited,NSEIL,23-06-2026
+100010003952024,0389/2024,SEBI,03-07-2024,,Pending,6,Sarvlok Vincom Private Limited,SEBI,23-06-2026
+100010003962024,0390/2024,SEBI,03-07-2024,,Pending,6,Baisakhi Tracom Private Limited,SEBI,23-06-2026
+100010003972024,0391/2024,SEBI,03-07-2024,27-09-2024,Dispose,7,Narendra Kumar Rathore,Securities and Exchange Board of India,23-06-2026
+100010003992024,0393/2024,SEBI,04-06-2024,29-04-2026,Dispose,17,AGI Greenpac Limited,SEBI,23-06-2026
+100010004002024,0394/2024,SEBI,08-07-2024,05-01-2026,Dispose,14,Religare Enterprises Limited,SEBI,23-06-2026
+100010004012024,0395/2024,SEBI,11-07-2024,13-08-2025,Dispose,9,Samtel India Ltd,BSE Limited,23-06-2026
+100010004042024,0397/2024,SEBI,29-06-2024,15-06-2026,Dispose,23,Mrs. Urrshila Kerkar,SEBI,23-06-2026
+100010004052024,0398/2024,SEBI,08-06-2024,08-05-2025,Dispose,5,Mr. Sanjay Madanlal Sanghvi,SEBI,23-06-2026
+100010004062024,0399/2024,SEBI,10-06-2024,24-07-2024,Dispose,2,Sanjay Madanlal Sanghvi,SEBI,23-06-2026
+100010004102024,0401/2024,SEBI,13-07-2024,12-12-2025,Dispose,16,Dr. Pawan Singh,SEBI,23-06-2026
+100010004112024,0402/2024,SEBI,27-06-2024,,Pending,15,NNM Securities Private Limited,SEBI,23-06-2026
+100010004072024,0403/2024,SEBI,17-07-2024,,Pending,15,M/S Capital Money Mantra,SEBI,23-06-2026
+100010004092024,0405/2024,SEBI,06-03-2024,,Pending,3,Herman Diogo Dsouza,NSEIL,23-06-2026
+100010004122024,0406/2024,SEBI,13-03-2024,,Pending,2,Ishan Anand Madiwale,NSEIL,23-06-2026
+100010004132024,0407/2024,SEBI,21-03-2024,,Pending,2,Sarbari Khan,NSEIL,23-06-2026
+100010004152024,0409/2024,SEBI,26-03-2024,,Pending,2,Priyadarshini Lobo,NSEIL,23-06-2026
+100010004172024,0410/2024,SEBI,02-04-2024,,Pending,4,Amit Nikam,NSEIL,23-06-2026
+100010004182024,0411/2024,SEBI,05-04-2024,,Pending,2,Jose Madan,NSEIL,23-06-2026
+100010004202024,0413/2024,SEBI,05-04-2024,,Pending,2,Lourdes Fernandes,NSEIL,23-06-2026
+100010004162024,0414/2024,SEBI,05-04-2024,,Pending,2,Nikhil Fernandes,NSEIL,23-06-2026
+100010004212024,0415/2024,SEBI,15-03-2024,23-10-2024,Dispose,3,Mr. Shem Raja Sudhakar,Securities and Exchange Board of India,23-06-2026
+100010004232024,0417/2024,SEBI,27-03-2024,17-09-2025,Dispose,12,Kollenmareth Ooman Isaac,SEBI,23-06-2026
+100010004242024,0418/2024,SEBI,03-04-2024,03-01-2025,Dispose,4,Ved Brothers Securities Pvt. Ltd.,NSE Clearing Limited,23-06-2026
+100010004262024,0420/2024,SEBI,24-07-2024,,Pending,2,Rakesh Kumar Wadhwan,SEBI,23-06-2026
+100010004272024,0421/2024,SEBI,12-04-2024,,Pending,2,Sarang Wadhwan,SEBI,23-06-2026
+100010004282024,0422/2024,SEBI,18-04-2024,,Pending,12,Abhipra Capital Limited,NSEIL,23-06-2026
+100010004292024,0424/2024,SEBI,26-07-2024,23-09-2024,Dispose,3,Nilesh Parekh,BSE Limited,23-06-2026
+100010004302024,0425/2024,SEBI,26-07-2024,23-09-2024,Dispose,3,Ashmi Parekh,BSE Limited,23-06-2026
+100010004322024,0426/2024,SEBI,27-06-2024,08-05-2026,Dispose,35,Mr Alpesh Vasanji Furiya,SEBI,23-06-2026
+100010004332024,0428/2024,SEBI,22-07-2024,06-12-2024,Dispose,7,Benzer Department Stores Pvt. Ltd.,Securities and Exchange Board of India,23-06-2026
+100010004342024,0429/2024,SEBI,03-03-2024,05-08-2024,Dispose,1,PRB Securities Private Limited,Securities and Exchange Board of India,23-06-2026
+100010004352024,0430/2024,SEBI,03-03-2024,05-08-2024,Dispose,1,Crosseas Capital  Services  Private Limited,Securities and Exchange Board of India,23-06-2026
+100010004362024,0432/2024,SEBI,15-03-2024,23-10-2024,Dispose,2,Mrs. Chandra Ravindran,Securities and Exchange Board of India,23-06-2026
+100010004382024,0433/2024,SEBI,16-03-2024,14-08-2024,Dispose,2,Maria Fatima Dasilva Gracias,National Stock Exchange Of India Limited,23-06-2026
+100010004392024,0434/2024,SEBI,17-03-2024,18-12-2024,Dispose,5,Nishaan Singh,SEBI,23-06-2026
+100010004412024,0436/2024,SEBI,02-04-2024,,Pending,5,Anand H Soni,SEBI,23-06-2026
+100010004422024,0437/2024,SEBI,02-04-2024,,Pending,1,Puneet,SEBI,23-06-2026
+100010004432024,0438/2024,SEBI,15-04-2024,,Pending,2,United Polyfab Gujarat Limited,SEBI,23-06-2026
+100010004452024,0440/2024,SEBI,27-05-2024,,Pending,2,Amay Spincot Private Limited,SEBI,23-06-2026
+100010004462024,0441/2024,SEBI,03-06-2024,,Pending,2,Vishwakarma Trading House,SEBI,23-06-2026
+100010004472024,0442/2024,SEBI,27-04-2024,03-09-2025,Dispose,20,Kavi Commercial Company Limited,Metropolitan Stock Exchange of India Limited,23-06-2026
+100010004492024,0444/2024,SEBI,03-05-2024,,Pending,2,Aruna Wadhawan,SEBI,23-06-2026
+100010004502024,0445/2024,SEBI,03-05-2024,12-08-2024,Dispose,3,IFL Promoters Limited,Securities and Exchange Board of India,23-06-2026
+100010004512024,0446/2024,SEBI,09-05-2024,,Pending,1,Yogesh Kumar Sharma,NSEIL,23-06-2026
+100010004602024,0448/2024,SEBI,10-05-2024,,Pending,13,Rutmarg Commercials Pvt Ltd,SEBI,23-06-2026
+100010004612024,0449/2024,SEBI,18-05-2024,,Pending,11,Global Knitfab Ltd.,BSE Limited,23-06-2026
+100010004622024,0450/2024,SEBI,18-05-2024,,Pending,1,Dominic Lawrence Silverira,NSEIL,23-06-2026
+100010004642024,0452/2024,SEBI,18-05-2024,,Pending,1,Wilson Marcus Guilherme Mascarenhas,NSEIL,23-06-2026
+100010004652024,0453/2024,SEBI,18-05-2024,29-01-2025,Dispose,4,Goutam Patidar,SEBI,23-06-2026
+100010004662024,0454/2024,SEBI,07-03-2024,28-03-2025,Dispose,6,Mr. Deepak Bajaj,SEBI,23-06-2026
+100010004682024,0456/2024,SEBI,26-04-2024,,Pending,5,Paresh Mulji Kariya,SEBI,23-06-2026
+100010004692024,0457/2024,SEBI,24-04-2024,,Pending,5,Anugrah Shares and Stock Brokers Pvt. Ltd.,SEBI,23-06-2026
+100010004702024,0458/2024,SEBI,31-05-2024,,Pending,5,Nipun Singhal,SEBI,23-06-2026
+100010004722024,0460/2024,SEBI,10-06-2024,,Pending,4,Mr. Milind Babar,SEBI,23-06-2026
+100010004732024,0461/2024,SEBI,13-06-2024,,Pending,11,Patspin India Limited,BSE Limited,23-06-2026
+100010004742024,0462/2024,SEBI,13-06-2024,28-10-2025,Dispose,11,Gammon India Ltd.,BSE Limited,23-06-2026
+100010004752024,0464/2024,SEBI,15-06-2024,15-12-2025,Dispose,11,Dilip Ranjit Saha,SEBI,23-06-2026

@@ -1,0 +1,81 @@
+{
+    "started_at": "2026-06-23T17:45:51",
+    "completed_at": "2026-06-23T17:45:51",
+    "output_dir": "exports",
+    "expected_counts": {
+        "2022": 992,
+        "2023": 726,
+        "2024": 530,
+        "2025": 433
+    },
+    "years": {},
+    "errors": [],
+    "audit_rows": [
+        {
+            "year": "2022",
+            "actual_count": 992,
+            "expected_count": 992,
+            "difference": 0,
+            "status": "OK",
+            "searched_this_run": 0,
+            "found_this_run": 0,
+            "saved_this_run": 0,
+            "highest_found_case_no": "",
+            "last_checked_case_no": "",
+            "first_appeal_no": "0001/2022",
+            "last_appeal_no": "1046/2022",
+            "stop_reason": "",
+            "errors": 0
+        },
+        {
+            "year": "2023",
+            "actual_count": 726,
+            "expected_count": 726,
+            "difference": 0,
+            "status": "OK",
+            "searched_this_run": 0,
+            "found_this_run": 0,
+            "saved_this_run": 0,
+            "highest_found_case_no": "",
+            "last_checked_case_no": "",
+            "first_appeal_no": "0001/2023",
+            "last_appeal_no": "0726/2023",
+            "stop_reason": "",
+            "errors": 0
+        },
+        {
+            "year": "2024",
+            "actual_count": 530,
+            "expected_count": 530,
+            "difference": 0,
+            "status": "OK",
+            "searched_this_run": 0,
+            "found_this_run": 0,
+            "saved_this_run": 0,
+            "highest_found_case_no": "",
+            "last_checked_case_no": "",
+            "first_appeal_no": "0001/2024",
+            "last_appeal_no": "0723/2024",
+            "stop_reason": "",
+            "errors": 0
+        },
+        {
+            "year": "2025",
+            "actual_count": 433,
+            "expected_count": 433,
+            "difference": 0,
+            "status": "OK",
+            "searched_this_run": 0,
+            "found_this_run": 0,
+            "saved_this_run": 0,
+            "highest_found_case_no": "",
+            "last_checked_case_no": "",
+            "first_appeal_no": "0001/2025",
+            "last_appeal_no": "0571/2025",
+            "stop_reason": "",
+            "errors": 0
+        }
+    ],
+    "combined_csv_count": 2681,
+    "log_file": "exports/sat_scraper.log"
+}
